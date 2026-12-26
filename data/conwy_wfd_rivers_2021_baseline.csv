@@ -1,0 +1,24 @@
+wbid,wb_name,op_catch,hm_desig,overall,ecological,chemical,driving_element,phosphate_p,phosphate_conf,phosphate_roll,ammonia,ammonia_conf,dissolved_oxygen,bod,ph,fish,invertebrates,macrophytes_phytobenthos
+GB110066059840,Gyffin,Conwy Lower,Natural,Good,Good,High,Fish;Inverts;P,Good,Uncertain,2013,High,Quite Certain,High,,High,Good,Good,
+GB110066059902,Ganol East,Dulas Ganol,Heavily Modified,Moderate,Moderate,High,DO;P;Mit_Assmnt,Moderate,Very Certain,2014,High,Uncertain,Bad,,High,,Moderate,High
+GB110066060030,Conwy - tidal limit to Merddwr,Conwy Lower,Natural,Moderate,Moderate,Moderate,Cadmium;Zinc,High,Quite Certain,,High,Very Certain,High,,High,,High,Good
+GB110066059800,Nant Garreg-Ddu,Conwy Lower,Natural,Moderate,Moderate,High,P,Moderate,Uncertain,,High,Very Certain,High,,High,,High,
+GB110066054791,Conwy - upstream Merddwr,Conwy Upper,Natural,Good,Good,High,Fish;Inverts;Mac_Phyto;Hydro,High,Very Certain,2014,High,Very Certain,High,,High,Good,Good,Good
+GB110066054810,Machno,Conwy Upper,Natural,Good,Good,High,Morph,High,Very Certain,2014,High,Very Certain,High,High,High,High,High,
+GB110066054820,Merddwr (Conwy),Conwy Upper,Natural,Good,Good,High,Inverts;P,Good,Quite Certain,2013,High,Quite Certain,High,High,High,High,Good,
+GB110066054840,Iwrch,Conwy Upper,Natural,Good,Good,High,Inverts;Morph,High,Uncertain,2014,High,Very Certain,High,,High,High,Good,
+GB110066054850,Llugwy - Conwy to Nantygwryd,Conwy Upper,Heavily Modified,Moderate,Moderate,High,Mit_Assmnt,High,Very Certain,2014,High,Very Certain,High,High,Good,,Good,Good
+GB110066054830,Nantygwryd,Conwy Upper,Natural,Good,Good,High,Fish;Inverts;ANC;NH3;pH;P,Good,Uncertain,,Good,Uncertain,High,,Good,Good,Good,
+GB110066054870,Llugwy - Nantygwryd to Ffynon Llugwy,Conwy Upper,Heavily Modified,Moderate,Moderate,High,Mit_Assmnt,High,Very Certain,2014,High,Very Certain,High,,High,High,Good,Good
+GB110066054780,Caletwr (Conwy),Conwy Upper,Natural,Good,Good,High,Inverts;Morph,High,Very Certain,2014,High,Very Certain,High,,High,High,Good,High
+GB110066054880,Crafnant,Conwy Lower,Natural,Moderate,Moderate,Moderate,Cadmium;Zinc,Good,Uncertain,,Good,Uncertain,High,,High,High,,
+GB110066054890,Ddu (Conwy),Conwy Lower,Heavily Modified,Moderate,Moderate,High,Mit_Assmnt,High,Very Certain,2014,High,Very Certain,High,,High,High,Good,High
+GB110066054940,Lledr,Conwy Upper,Natural,Good,Good,High,Hydro;Morph,High,Very Certain,2013,High,Very Certain,High,High,High,High,High,
+GB110066059690,Porth-llwyd,Conwy Lower,Heavily Modified,Moderate,Moderate,High,Mit_Assmnt,High,Very Certain,2014,High,Very Certain,High,,High,Moderate,,
+GB110066059740,Dulyn,Conwy Lower,Heavily Modified,Moderate,Moderate,High,Mit_Assmnt,,,,High,Very Certain,High,,High,Poor,High,
+GB110066059780,Roe,Conwy Lower,Natural,Good,Good,High,Mac_Phyto;P,Good,Uncertain,2013,High,Very Certain,High,,High,High,High,Good
+GB110066059790,Hiraethlyn,Conwy Lower,Natural,Moderate,Moderate,High,Fish;Mac_Phyto;P,Moderate,Very Certain,,High,Quite Certain,High,,High,Moderate,Good,Moderate
+GB110066054860,Nant y Goron,Conwy Lower,Natural,Moderate,Moderate,High,Mac_Phyto,Good,Quite Certain,,High,Very Certain,High,,High,High,Good,Moderate
+GB110066059810,Dulas - upper,Dulas Ganol,Natural,Good,Good,High,Morph,,,,High,Very Certain,,,High,,High,
+GB110066059830,Nant y Fedw (Dulas),Dulas Ganol,Natural,Moderate,Moderate,High,P,Poor,Uncertain,,Good,Quite Certain,High,,High,,Good,Good
+GB110066059860,Dulas - lower,Dulas Ganol,Natural,Poor,Poor,High,Fish,Moderate,Uncertain,2013,High,Quite Certain,High,High,High,Poor,High,

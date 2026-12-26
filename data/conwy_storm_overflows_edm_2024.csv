@@ -1,0 +1,35 @@
+site_name,permit,water_company,easting,northing,counted_spills_2024,total_duration_hrs_2024,edm_operation_percent,local_authority,conwy_waterbody_catchment
+Cwm Penmachno WwTW Settled Storm,Unpermitted-75303,Dwr Cymru Welsh Water,276766,348023,270.0,5976.0,99.03,Conwy,Machno
+Screened Storm Sewage at Dolwyddelan WwTW,CG0397001,Dwr Cymru Welsh Water,274358,352428,186.0,3582.0,99.52,Conwy,Lledr
+Capel Curig Sd.Scheme CSO,CG0074201,Dwr Cymru Welsh Water,273699,356822,175.0,2841.25,99.97,Conwy,Llugwy - Conwy to Nantygwryd
+Dolgarrog CSO No. 2,CG0075601,Dwr Cymru Welsh Water,277302,368801,148.0,2142.0,99.85,Conwy,Dulyn
+Cwm Penmachno - CSO,CG0163101,Dwr Cymru Welsh Water,276733,347986,147.0,2524.5,98.8,Conwy,Machno
+CSO at Rowen STW,AB3495HF,Dwr Cymru Welsh Water,276059,371798,130.0,415.0,99.7,Conwy,Roe
+BRYN AFON CSO,CG0439401,Dwr Cymru Welsh Water,280866,360927,112.0,44.25,98.45,Conwy,Nant y Goron
+SPS at Llanrwst STW  Llanrwst  Conwy,CG0408101,Dwr Cymru Welsh Water,279477,361781,91.0,371.25,99.87,Conwy,Conwy - tidal limit to Merddwr
+Eglwysbach Wastewater Treatment Works,CG0030701,Dwr Cymru Welsh Water,280104,371021,88.0,1406.25,99.43,Conwy,Hiraethlyn
+Betws y Coed Golf Club PS,CG0099101,Dwr Cymru Welsh Water,279723,356731,81.0,939.5,99.75,Conwy,Conwy - tidal limit to Merddwr
+Settled Storm Overflow at Betws-yn-Rhos Wastewater Treatment Works,CG0462901,Dwr Cymru Welsh Water,290775,373719,72.0,1436.75,99.9,Conwy,Nant y Fedw (Dulas)
+Mill Rd SPS,CG0162801,Dwr Cymru Welsh Water,279527,357016,69.0,1223.25,99.87,Conwy,Llugwy - Conwy to Nantygwryd
+LLAN PENMACHNO STW SCREENED CSO,CG0114602,Dwr Cymru Welsh Water,279560,351364,65.0,899.5,88.12,Conwy,Machno
+Settled Storm Storage at Llanrwst STW  Llanwrst  Conwy,CG0062001,Dwr Cymru Welsh Water,279477,361781,61.0,480.25,99.95,Conwy,Conwy - tidal limit to Merddwr
+Betws-yn-Rhos Wastewater Treatment Works,CG0088601,Dwr Cymru Welsh Water,290775,373719,54.0,811.0,99.98,Conwy,Nant y Fedw (Dulas)
+Waterloo SPS,CG0099301,Dwr Cymru Welsh Water,279749,355979,39.0,381.0,99.88,Conwy,Conwy - tidal limit to Merddwr
+Glanwydden Pumping Station CSO & EO,CG0184601,Dwr Cymru Welsh Water,281975,380632,36.0,381.75,99.88,Conwy,Ganol East
+CSO & SPS Nr 2250 Dolwyddlean,CG0397101,Dwr Cymru Welsh Water,273790,352414,33.0,129.75,97.39,Conwy,Lledr
+Betws-y-Coed Wastewater Treatment Works,CG0099001,Dwr Cymru Welsh Water,279543,356996,31.0,521.25,99.99,Conwy,Llugwy - Conwy to Nantygwryd
+Capel Curig Wastewater Treatment Works,CG0043601,Dwr Cymru Welsh Water,273699,356822,30.0,537.0,88.59,Conwy,Llugwy - Conwy to Nantygwryd
+Llanrwst Wastewater Treatment Works,CG0019101,Dwr Cymru Welsh Water,279477,361781,26.0,222.75,100.0,Conwy,Conwy - tidal limit to Merddwr
+Betwys Y Coed Muriau P.S.,CG0184401,Dwr Cymru Welsh Water,279988,356789,25.0,35.5,99.82,Conwy,Conwy - tidal limit to Merddwr
+Llandudno Road CSO,CG0162101,Dwr Cymru Welsh Water,282514,380961,18.0,8.75,98.79,Conwy,Ganol East
+Rhyd Y Foel PS,CG0185501,Dwr Cymru Welsh Water,290959,376629,15.0,41.75,99.87,Conwy,Dulas - lower
+Pentrefoelas - CSO,CG0167001,Dwr Cymru Welsh Water,287122,351467,14.0,47.25,99.33,Conwy,Merddwr (Conwy)
+"Pentre Ddu CSO, Betws-y-Coed",CG0162901,Dwr Cymru Welsh Water,278500,356600,13.0,30.75,84.61,Conwy,Llugwy - Conwy to Nantygwryd
+"Pentre Felin CSO, Betws Y Coed",Unpermitted-72428,Dwr Cymru Welsh Water,279268,356746,11.0,201.0,37.5,Conwy,Llugwy - Conwy to Nantygwryd
+Llanwrst CSO,CG0356001,Dwr Cymru Welsh Water,280095,361501,6.0,17.25,67.18,Conwy,Conwy - tidal limit to Merddwr
+Llan Penmachno Wastewater Treatment Works,CG0114601,Dwr Cymru Welsh Water,279560,351364,6.0,47.5,99.84,Conwy,Machno
+CSO AT BETTWYS YN RHOS SPORTS GROUND,CG0035501,Dwr Cymru Welsh Water,290670,373750,4.0,3.0,80.12,Conwy,Nant y Fedw (Dulas)
+HENDRE ROAD SSO,CG0094301,Dwr Cymru Welsh Water,277610,376985,1.0,0.25,99.89,Conwy,Gyffin
+ST. AGNES ROAD CSO,CG0162501,Dwr Cymru Welsh Water,277781,376941,1.0,0.25,99.87,Conwy,Gyffin
+Betws y Coed WwTW Settled Storm,CG0428601,Dwr Cymru Welsh Water,279543,356996,0.0,0.0,99.94,Conwy,Llugwy - Conwy to Nantygwryd
+"LLANDULAS MILL ST CSO   , ,",CG0356501,Dwr Cymru Welsh Water,290920,378180,,,,Conwy,Dulas - lower

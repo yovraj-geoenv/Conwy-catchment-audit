@@ -1,0 +1,566 @@
+{
+ "total_rows_both_files": 109815,
+ "filtered_rows_before_deviating_exclusion": 8294,
+ "deviating_excluded": 143,
+ "clean_rows": 8151,
+ "stations_with_data": 120,
+ "river_stations_with_data": 85,
+ "years": [
+  2015,
+  2025
+ ],
+ "by_determinand": {
+  "Ammoniacal nitrogen as N (mg/l)": {
+   "n": 1789,
+   "censored": 541,
+   "stations": 69
+  },
+  "Dissolved oxygen (% saturation)": {
+   "n": 1979,
+   "censored": 0,
+   "stations": 95
+  },
+  "Dissolved oxygen as O2 (mg/l)": {
+   "n": 46,
+   "censored": 0,
+   "stations": 6
+  },
+  "Orthophosphate reactive as P (mg/l)": {
+   "n": 1097,
+   "censored": 481,
+   "stations": 53
+  },
+  "Suspended solids at 105C (mg/l)": {
+   "n": 2068,
+   "censored": 785,
+   "stations": 54
+  },
+  "Total oxidised nitrogen as N (mg/l)": {
+   "n": 1172,
+   "censored": 172,
+   "stations": 53
+  }
+ },
+ "river_median_all_years": {
+  "Ammoniacal nitrogen as N (mg/l)": 0.015,
+  "Dissolved oxygen (% saturation)": 98.1,
+  "Dissolved oxygen as O2 (mg/l)": 11.285,
+  "Orthophosphate reactive as P (mg/l)": 0.01,
+  "Suspended solids at 105C (mg/l)": 1.5,
+  "Total oxidised nitrogen as N (mg/l)": 0.45
+ },
+ "key_stations_phosphate": {
+  "S25364": {
+   "name": "R. Conwy, Gower Bridge",
+   "n": 31,
+   "median": 0.0116
+  },
+  "S25001": {
+   "name": "R. Conwy at Railway Bridge",
+   "n": 49,
+   "median": 0.01
+  },
+  "S26285": {
+   "name": "Nant Garreg Ddu",
+   "n": 23,
+   "median": 0.0415
+  },
+  "S28204": {
+   "name": "Nant y Fedw u/s Afon Dulas",
+   "n": 60,
+   "median": 0.109
+  }
+ },
+ "worst_river_phosphate_medians_n8": [
+  {
+   "station_number": "S25574",
+   "station_name": "NANT Y FFYNNON, ABERGELE ROAD",
+   "n": 16,
+   "median": 0.0648
+  },
+  {
+   "station_number": "S25277",
+   "station_name": "DULAS U/S SPRING DIS.",
+   "n": 12,
+   "median": 0.074
+  },
+  {
+   "station_number": "S25261",
+   "station_name": "RIVER DULAS, PANT GLAN YR AFON",
+   "n": 11,
+   "median": 0.078
+  },
+  {
+   "station_number": "S1294",
+   "station_name": "NANT Y GROES, BELOW EIRAS PARK",
+   "n": 16,
+   "median": 0.0843
+  },
+  {
+   "station_number": "S26305",
+   "station_name": "NANT Y GROES @ FOOTBDG DS A547",
+   "n": 16,
+   "median": 0.0859
+  },
+  {
+   "station_number": "S25571",
+   "station_name": "NANT YSGUBORNEWYDD",
+   "n": 16,
+   "median": 0.0912
+  },
+  {
+   "station_number": "S28204",
+   "station_name": "NANT Y FEDW U/S AFON DULAS",
+   "n": 60,
+   "median": 0.109
+  },
+  {
+   "station_number": "S28202",
+   "station_name": "NANT Y FEDW U/S PENIARTH FARM",
+   "n": 13,
+   "median": 0.166
+  }
+ ],
+ "annual_river": [
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2015,
+   "n": 308,
+   "median": 0.015,
+   "censored": 227,
+   "stations": 31
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2016,
+   "n": 39,
+   "median": 0.015,
+   "censored": 20,
+   "stations": 8
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2017,
+   "n": 43,
+   "median": 0.015,
+   "censored": 27,
+   "stations": 8
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2018,
+   "n": 30,
+   "median": 0.015,
+   "censored": 12,
+   "stations": 8
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2019,
+   "n": 125,
+   "median": 0.034,
+   "censored": 54,
+   "stations": 15
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2020,
+   "n": 16,
+   "median": 0.009,
+   "censored": 4,
+   "stations": 6
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2021,
+   "n": 28,
+   "median": 0.0207,
+   "censored": 1,
+   "stations": 10
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2022,
+   "n": 97,
+   "median": 0.0132,
+   "censored": 12,
+   "stations": 16
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2023,
+   "n": 165,
+   "median": 0.0094,
+   "censored": 41,
+   "stations": 23
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2024,
+   "n": 217,
+   "median": 0.0142,
+   "censored": 37,
+   "stations": 28
+  },
+  {
+   "determinand": "Ammoniacal nitrogen as N (mg/l)",
+   "year": 2025,
+   "n": 318,
+   "median": 0.0164,
+   "censored": 32,
+   "stations": 33
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2015,
+   "n": 315,
+   "median": 99.07,
+   "censored": 0,
+   "stations": 31
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2016,
+   "n": 40,
+   "median": 96.55,
+   "censored": 0,
+   "stations": 8
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2017,
+   "n": 52,
+   "median": 100.95,
+   "censored": 0,
+   "stations": 8
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2018,
+   "n": 32,
+   "median": 96.25,
+   "censored": 0,
+   "stations": 8
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2019,
+   "n": 90,
+   "median": 100.2,
+   "censored": 0,
+   "stations": 15
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2020,
+   "n": 16,
+   "median": 100.3,
+   "censored": 0,
+   "stations": 6
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2021,
+   "n": 28,
+   "median": 102.25,
+   "censored": 0,
+   "stations": 10
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2022,
+   "n": 379,
+   "median": 97.2,
+   "censored": 0,
+   "stations": 44
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2023,
+   "n": 181,
+   "median": 98.7,
+   "censored": 0,
+   "stations": 27
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2024,
+   "n": 286,
+   "median": 97.35,
+   "censored": 0,
+   "stations": 34
+  },
+  {
+   "determinand": "Dissolved oxygen (% saturation)",
+   "year": 2025,
+   "n": 421,
+   "median": 97.7,
+   "censored": 0,
+   "stations": 40
+  },
+  {
+   "determinand": "Dissolved oxygen as O2 (mg/l)",
+   "year": 2015,
+   "n": 46,
+   "median": 11.285,
+   "censored": 0,
+   "stations": 6
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2015,
+   "n": 7,
+   "median": 0.0344,
+   "censored": 0,
+   "stations": 1
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2016,
+   "n": 22,
+   "median": 0.0264,
+   "censored": 7,
+   "stations": 8
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2017,
+   "n": 43,
+   "median": 0.01,
+   "censored": 22,
+   "stations": 8
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2018,
+   "n": 30,
+   "median": 0.0205,
+   "censored": 11,
+   "stations": 8
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2019,
+   "n": 125,
+   "median": 0.046,
+   "censored": 31,
+   "stations": 15
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2020,
+   "n": 16,
+   "median": 0.0088,
+   "censored": 3,
+   "stations": 6
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2021,
+   "n": 28,
+   "median": 0.0422,
+   "censored": 3,
+   "stations": 10
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2022,
+   "n": 97,
+   "median": 0.0251,
+   "censored": 19,
+   "stations": 16
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2023,
+   "n": 165,
+   "median": 0.002,
+   "censored": 132,
+   "stations": 23
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2024,
+   "n": 217,
+   "median": 0.002,
+   "censored": 133,
+   "stations": 28
+  },
+  {
+   "determinand": "Orthophosphate reactive as P (mg/l)",
+   "year": 2025,
+   "n": 318,
+   "median": 0.0246,
+   "censored": 119,
+   "stations": 33
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2015,
+   "n": 112,
+   "median": 1.5,
+   "censored": 93,
+   "stations": 9
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2016,
+   "n": 20,
+   "median": 1.5,
+   "censored": 14,
+   "stations": 3
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2017,
+   "n": 25,
+   "median": 1.5,
+   "censored": 19,
+   "stations": 3
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2018,
+   "n": 8,
+   "median": 1.5,
+   "censored": 6,
+   "stations": 2
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2019,
+   "n": 24,
+   "median": 1.5,
+   "censored": 18,
+   "stations": 2
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2020,
+   "n": 16,
+   "median": 4.75,
+   "censored": 7,
+   "stations": 6
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2022,
+   "n": 60,
+   "median": 3.0,
+   "censored": 28,
+   "stations": 7
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2023,
+   "n": 133,
+   "median": 1.5,
+   "censored": 81,
+   "stations": 16
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2024,
+   "n": 127,
+   "median": 1.5,
+   "censored": 83,
+   "stations": 13
+  },
+  {
+   "determinand": "Suspended solids at 105C (mg/l)",
+   "year": 2025,
+   "n": 164,
+   "median": 1.5,
+   "censored": 111,
+   "stations": 14
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2015,
+   "n": 6,
+   "median": 0.177,
+   "censored": 0,
+   "stations": 1
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2016,
+   "n": 28,
+   "median": 0.2225,
+   "censored": 5,
+   "stations": 9
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2017,
+   "n": 59,
+   "median": 0.35,
+   "censored": 8,
+   "stations": 9
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2018,
+   "n": 53,
+   "median": 0.316,
+   "censored": 5,
+   "stations": 9
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2019,
+   "n": 149,
+   "median": 1.7,
+   "censored": 13,
+   "stations": 16
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2020,
+   "n": 23,
+   "median": 0.44,
+   "censored": 6,
+   "stations": 7
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2021,
+   "n": 28,
+   "median": 1.295,
+   "censored": 0,
+   "stations": 10
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2022,
+   "n": 97,
+   "median": 2.41,
+   "censored": 10,
+   "stations": 16
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2023,
+   "n": 167,
+   "median": 0.28,
+   "censored": 43,
+   "stations": 24
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2024,
+   "n": 217,
+   "median": 0.37,
+   "censored": 37,
+   "stations": 28
+  },
+  {
+   "determinand": "Total oxidised nitrogen as N (mg/l)",
+   "year": 2025,
+   "n": 318,
+   "median": 1.09,
+   "censored": 44,
+   "stations": 33
+  }
+ ]
+}

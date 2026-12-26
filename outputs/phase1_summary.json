@@ -1,0 +1,36 @@
+{
+  "stations_bbox": 1306,
+  "stations_conwy": 347,
+  "stations_sampled_2015_2025": 131,
+  "wfd_waterbodies_2021": 23,
+  "wfd_waterbodies_2024": 23,
+  "overall_2021": {
+    "Moderate": 12,
+    "Good": 10,
+    "Poor": 1
+  },
+  "overall_2024": {
+    "Moderate": 11,
+    "Good": 10,
+    "Poor": 2
+  },
+  "phosphate_2024": {
+    "None": 13,
+    "Good": 5,
+    "Moderate": 2,
+    "High": 2,
+    "Poor": 1
+  },
+  "ammonia_2024": {
+    "High": 20,
+    "Good": 3
+  },
+  "do_2024": {
+    "High": 17,
+    "None": 5,
+    "Good": 1
+  },
+  "edm_overflows_in_catchment": 34,
+  "edm_total_spills_2024": 2058.0,
+  "edm_total_duration_hrs_2024": 27699.5
+}

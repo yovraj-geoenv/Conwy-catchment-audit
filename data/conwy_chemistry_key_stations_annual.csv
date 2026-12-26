@@ -1,0 +1,151 @@
+station_number,determinand,year,n,median
+S25001,Ammoniacal nitrogen as N (mg/l),2015,12,0.015
+S25001,Ammoniacal nitrogen as N (mg/l),2016,4,0.015
+S25001,Ammoniacal nitrogen as N (mg/l),2017,12,0.015
+S25001,Ammoniacal nitrogen as N (mg/l),2018,4,0.015
+S25001,Ammoniacal nitrogen as N (mg/l),2019,12,0.015
+S25001,Ammoniacal nitrogen as N (mg/l),2020,4,0.0078
+S25001,Ammoniacal nitrogen as N (mg/l),2022,4,0.010450000000000001
+S25001,Ammoniacal nitrogen as N (mg/l),2023,4,0.00885
+S25001,Ammoniacal nitrogen as N (mg/l),2024,4,0.0126
+S25001,Ammoniacal nitrogen as N (mg/l),2025,3,0.0145
+S25001,Dissolved oxygen (% saturation),2015,12,96.5
+S25001,Dissolved oxygen (% saturation),2016,4,93.65
+S25001,Dissolved oxygen (% saturation),2017,12,102.25
+S25001,Dissolved oxygen (% saturation),2018,4,100.0
+S25001,Dissolved oxygen (% saturation),2019,12,101.85
+S25001,Dissolved oxygen (% saturation),2020,4,99.9
+S25001,Dissolved oxygen (% saturation),2022,4,106.75
+S25001,Dissolved oxygen (% saturation),2023,4,102.3
+S25001,Dissolved oxygen (% saturation),2024,4,99.4
+S25001,Dissolved oxygen (% saturation),2025,3,105.9
+S25001,Orthophosphate reactive as P (mg/l),2016,2,0.01
+S25001,Orthophosphate reactive as P (mg/l),2017,12,0.01
+S25001,Orthophosphate reactive as P (mg/l),2018,4,0.0205
+S25001,Orthophosphate reactive as P (mg/l),2019,12,0.01
+S25001,Orthophosphate reactive as P (mg/l),2020,4,0.0075
+S25001,Orthophosphate reactive as P (mg/l),2022,4,0.004699999999999999
+S25001,Orthophosphate reactive as P (mg/l),2023,4,0.0033
+S25001,Orthophosphate reactive as P (mg/l),2024,4,0.00485
+S25001,Orthophosphate reactive as P (mg/l),2025,3,0.0051
+S25001,Suspended solids at 105C (mg/l),2015,11,1.5
+S25001,Suspended solids at 105C (mg/l),2016,4,1.5
+S25001,Suspended solids at 105C (mg/l),2017,12,1.5
+S25001,Suspended solids at 105C (mg/l),2018,4,1.5
+S25001,Suspended solids at 105C (mg/l),2019,12,1.5
+S25001,Suspended solids at 105C (mg/l),2020,4,1.5
+S25001,Suspended solids at 105C (mg/l),2022,4,1.5
+S25001,Suspended solids at 105C (mg/l),2023,4,1.5
+S25001,Suspended solids at 105C (mg/l),2024,12,1.5
+S25001,Suspended solids at 105C (mg/l),2025,11,1.5
+S25001,Total oxidised nitrogen as N (mg/l),2016,2,0.375
+S25001,Total oxidised nitrogen as N (mg/l),2017,12,0.405
+S25001,Total oxidised nitrogen as N (mg/l),2018,4,0.925
+S25001,Total oxidised nitrogen as N (mg/l),2019,12,0.41000000000000003
+S25001,Total oxidised nitrogen as N (mg/l),2020,4,0.5
+S25001,Total oxidised nitrogen as N (mg/l),2022,4,0.38
+S25001,Total oxidised nitrogen as N (mg/l),2023,4,0.355
+S25001,Total oxidised nitrogen as N (mg/l),2024,4,0.395
+S25001,Total oxidised nitrogen as N (mg/l),2025,3,0.42
+S25364,Ammoniacal nitrogen as N (mg/l),2015,17,0.015
+S25364,Ammoniacal nitrogen as N (mg/l),2016,3,0.0115
+S25364,Ammoniacal nitrogen as N (mg/l),2017,1,0.0042
+S25364,Ammoniacal nitrogen as N (mg/l),2018,4,0.01235
+S25364,Ammoniacal nitrogen as N (mg/l),2019,4,0.015
+S25364,Ammoniacal nitrogen as N (mg/l),2021,3,0.02
+S25364,Ammoniacal nitrogen as N (mg/l),2022,4,0.01285
+S25364,Ammoniacal nitrogen as N (mg/l),2023,4,0.01235
+S25364,Ammoniacal nitrogen as N (mg/l),2024,4,0.027450000000000002
+S25364,Ammoniacal nitrogen as N (mg/l),2025,4,0.0127
+S25364,Dissolved oxygen (% saturation),2015,17,98.4
+S25364,Dissolved oxygen (% saturation),2016,4,102.35
+S25364,Dissolved oxygen (% saturation),2017,5,101.0
+S25364,Dissolved oxygen (% saturation),2018,4,102.5
+S25364,Dissolved oxygen (% saturation),2019,4,99.05
+S25364,Dissolved oxygen (% saturation),2021,3,102.2
+S25364,Dissolved oxygen (% saturation),2022,4,103.85
+S25364,Dissolved oxygen (% saturation),2023,4,101.75
+S25364,Dissolved oxygen (% saturation),2024,4,97.15
+S25364,Dissolved oxygen (% saturation),2025,4,105.65
+S25364,Orthophosphate reactive as P (mg/l),2016,3,0.0242
+S25364,Orthophosphate reactive as P (mg/l),2017,1,0.0069
+S25364,Orthophosphate reactive as P (mg/l),2018,4,0.00625
+S25364,Orthophosphate reactive as P (mg/l),2019,4,0.0155
+S25364,Orthophosphate reactive as P (mg/l),2021,3,0.0263
+S25364,Orthophosphate reactive as P (mg/l),2022,4,0.01005
+S25364,Orthophosphate reactive as P (mg/l),2023,4,0.0101
+S25364,Orthophosphate reactive as P (mg/l),2024,4,0.0121
+S25364,Orthophosphate reactive as P (mg/l),2025,4,0.016050000000000002
+S25364,Suspended solids at 105C (mg/l),2015,13,1.5
+S25364,Total oxidised nitrogen as N (mg/l),2016,3,0.342
+S25364,Total oxidised nitrogen as N (mg/l),2017,2,0.6699999999999999
+S25364,Total oxidised nitrogen as N (mg/l),2018,4,0.5565
+S25364,Total oxidised nitrogen as N (mg/l),2019,4,0.525
+S25364,Total oxidised nitrogen as N (mg/l),2021,3,0.71
+S25364,Total oxidised nitrogen as N (mg/l),2022,4,0.46499999999999997
+S25364,Total oxidised nitrogen as N (mg/l),2023,4,0.55
+S25364,Total oxidised nitrogen as N (mg/l),2024,4,0.42000000000000004
+S25364,Total oxidised nitrogen as N (mg/l),2025,4,0.52
+S26285,Ammoniacal nitrogen as N (mg/l),2015,4,0.0225
+S26285,Ammoniacal nitrogen as N (mg/l),2016,4,0.015
+S26285,Ammoniacal nitrogen as N (mg/l),2017,4,0.0225
+S26285,Ammoniacal nitrogen as N (mg/l),2018,4,0.03
+S26285,Ammoniacal nitrogen as N (mg/l),2019,1,0.015
+S26285,Ammoniacal nitrogen as N (mg/l),2023,4,0.02185
+S26285,Ammoniacal nitrogen as N (mg/l),2024,4,0.0194
+S26285,Ammoniacal nitrogen as N (mg/l),2025,4,0.01335
+S26285,Dissolved oxygen (% saturation),2015,4,97.85
+S26285,Dissolved oxygen (% saturation),2016,4,91.9
+S26285,Dissolved oxygen (% saturation),2017,4,101.6
+S26285,Dissolved oxygen (% saturation),2018,4,90.9
+S26285,Dissolved oxygen (% saturation),2019,1,104.0
+S26285,Dissolved oxygen (% saturation),2023,4,101.8
+S26285,Dissolved oxygen (% saturation),2024,4,99.44999999999999
+S26285,Dissolved oxygen (% saturation),2025,4,103.55
+S26285,Orthophosphate reactive as P (mg/l),2016,2,0.102
+S26285,Orthophosphate reactive as P (mg/l),2017,4,0.0505
+S26285,Orthophosphate reactive as P (mg/l),2018,4,0.10400000000000001
+S26285,Orthophosphate reactive as P (mg/l),2019,1,0.026
+S26285,Orthophosphate reactive as P (mg/l),2023,4,0.06420000000000001
+S26285,Orthophosphate reactive as P (mg/l),2024,4,0.02885
+S26285,Orthophosphate reactive as P (mg/l),2025,4,0.0553
+S26285,Total oxidised nitrogen as N (mg/l),2016,2,1.5350000000000001
+S26285,Total oxidised nitrogen as N (mg/l),2017,4,2.5199999999999996
+S26285,Total oxidised nitrogen as N (mg/l),2018,4,2.4699999999999998
+S26285,Total oxidised nitrogen as N (mg/l),2019,1,5.78
+S26285,Total oxidised nitrogen as N (mg/l),2023,4,2.055
+S26285,Total oxidised nitrogen as N (mg/l),2024,4,2.1799999999999997
+S26285,Total oxidised nitrogen as N (mg/l),2025,4,2.115
+S28204,Ammoniacal nitrogen as N (mg/l),2015,12,0.1015
+S28204,Ammoniacal nitrogen as N (mg/l),2019,24,0.171
+S28204,Ammoniacal nitrogen as N (mg/l),2020,2,0.1934
+S28204,Ammoniacal nitrogen as N (mg/l),2021,3,0.19
+S28204,Ammoniacal nitrogen as N (mg/l),2022,11,0.159
+S28204,Ammoniacal nitrogen as N (mg/l),2023,4,0.1592
+S28204,Ammoniacal nitrogen as N (mg/l),2024,12,0.0802
+S28204,Ammoniacal nitrogen as N (mg/l),2025,4,0.02995
+S28204,Dissolved oxygen (% saturation),2015,12,96.65
+S28204,Dissolved oxygen (% saturation),2019,12,97.5
+S28204,Dissolved oxygen (% saturation),2020,2,97.2
+S28204,Dissolved oxygen (% saturation),2021,3,93.0
+S28204,Dissolved oxygen (% saturation),2022,11,88.4
+S28204,Dissolved oxygen (% saturation),2023,5,92.2
+S28204,Dissolved oxygen (% saturation),2024,12,95.55
+S28204,Dissolved oxygen (% saturation),2025,4,97.30000000000001
+S28204,Orthophosphate reactive as P (mg/l),2019,24,0.107
+S28204,Orthophosphate reactive as P (mg/l),2020,2,0.0622
+S28204,Orthophosphate reactive as P (mg/l),2021,3,0.0987
+S28204,Orthophosphate reactive as P (mg/l),2022,11,0.288
+S28204,Orthophosphate reactive as P (mg/l),2023,4,0.11165
+S28204,Orthophosphate reactive as P (mg/l),2024,12,0.109
+S28204,Orthophosphate reactive as P (mg/l),2025,4,0.09809999999999999
+S28204,Suspended solids at 105C (mg/l),2020,2,11.75
+S28204,Suspended solids at 105C (mg/l),2022,11,7.0
+S28204,Suspended solids at 105C (mg/l),2023,9,16.5
+S28204,Total oxidised nitrogen as N (mg/l),2019,24,4.664999999999999
+S28204,Total oxidised nitrogen as N (mg/l),2020,2,4.245
+S28204,Total oxidised nitrogen as N (mg/l),2021,3,2.71
+S28204,Total oxidised nitrogen as N (mg/l),2022,11,3.92
+S28204,Total oxidised nitrogen as N (mg/l),2023,4,3.945
+S28204,Total oxidised nitrogen as N (mg/l),2024,12,2.99
+S28204,Total oxidised nitrogen as N (mg/l),2025,4,2.7350000000000003
